@@ -39,7 +39,7 @@ Replace `<username> `and `<repository>` with the appropriate values for your rep
                                 4)Configuring GitHub-Webhook
                                 5)Installing GitHub integration plugin
                                 6)Configuring Jenkins
-**PreRequistite : **
+**Prerequisite:** 
 Start the EC2 Instance and install 1)Docker 2)docker-compose 3)Java , jdk , jre. 4)jenkins & configure jenkins on localhost 5)GitHub Webhook integration
 
 **Things to take a Note of** 1)Location of Project 2) Presence of Dockerfile & docker-compose file in the folder Directory
